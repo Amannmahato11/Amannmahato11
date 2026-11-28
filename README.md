@@ -1,7 +1,7 @@
-#MyCertifications
+# My Certifications
 ## freeCodeCamp
--[Responsive Web Design Certification]
-https://www.freecodecamp.org/certification/fcc-0d16b07d-65ae-4176-b7dd-a5d654514640/responsive-web-design-v9
+- [Responsive Web Design Certification]
+(https://www.freecodecamp.org/certification/fcc-0d16b07d-65ae-4176-b7dd-a5d654514640/responsive-web-design-v9)
 
 <!--
 **Amannmahato11/Amannmahato11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
